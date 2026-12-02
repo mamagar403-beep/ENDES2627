@@ -8,6 +8,7 @@ public class Actividad1Controller {
 
     @GetMapping("/saludo")
     public String saludo() {
+
         return "¡Hola, Spring Boot!";
     }
 }

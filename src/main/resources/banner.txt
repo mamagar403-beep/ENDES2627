@@ -1,0 +1,5 @@
+=========================================================
+   IES KURSAAL - 1º DAW (ENTORNOS DE DESARROLLO)
+   Aplicación Spring Boot iniciada correctamente
+   Puerto configurado: ${server.port:8080}
+=========================================================
