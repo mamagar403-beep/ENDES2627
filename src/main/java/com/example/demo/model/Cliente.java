@@ -5,6 +5,8 @@ public class Cliente {
     private String correo;
     private String telefono;
 
+    public Cliente() {}
+
     public String getNombre() { return nombre; }
     public void setNombre(String nombre) { this.nombre = nombre; }
 

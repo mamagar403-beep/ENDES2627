@@ -6,6 +6,7 @@ public class PedidoRequest {
     private Cliente cliente;
     private List<Producto> productos;
 
+    public PedidoRequest() {}
     public Cliente getCliente() { return cliente; }
     public void setCliente(Cliente cliente) { this.cliente = cliente; }
 

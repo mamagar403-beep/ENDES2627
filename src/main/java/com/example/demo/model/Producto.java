@@ -4,6 +4,8 @@ public class Producto {
     private String nombre;
     private double precio;
 
+    public Producto() {}
+
     // Constructor
     public Producto(String nombre, double precio) {
         this.nombre = nombre;
